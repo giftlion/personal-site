@@ -4,8 +4,8 @@ import PostCard from "../components/PostCard";
 import ProjectCard from "../components/ProjectCard";
 
 export const metadata = {
-  title: "Netanel - Full Stack Developer",
-  description: "Personal blog and portfolio of Netanel, a passionate full stack developer",
+  title: "Netanel - Software Engineer",
+  description: "Personal blog and portfolio of Netanel, a software engineer building AI agents",
 };
 
 export default async function HomePage() {
@@ -20,14 +20,14 @@ export default async function HomePage() {
             Hey, I'm <span className="text-gray-400">Netanel</span>.
           </h1>
           <h2 className="text-2xl md:text-3xl text-gray-400 mb-8">
-            Full Stack Developer.
+            Software Engineer.
           </h2>
         </div>
 
         <div className="mb-12">
           <p className="text-lg text-gray-300 leading-relaxed max-w-2xl">
-            Passionate about TypeScript, Next.js, and modern web development.
-            Building scalable applications with clean code and innovative solutions.
+            Passionate about TypeScript, Next.js, and building AI agents.
+            Shipping software with clean code, practical automation, and tools that do real work.
           </p>
         </div>
       </section>

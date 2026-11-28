@@ -9,8 +9,8 @@ import './globals.css'
 import "nextra-theme-blog/style.css";
 
 export const metadata = {
-  title: "Netanel - Full Stack Developer",
-  description: "Personal blog and portfolio of Netanel, a passionate full stack developer",
+  title: "Netanel - Software Engineer",
+  description: "Personal blog and portfolio of Netanel, a software engineer building AI agents",
 };
 
 export default async function RootLayout({ children }) {
